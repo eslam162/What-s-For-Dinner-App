@@ -1,0 +1,375 @@
+*,
+*::after,
+*::before {
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+:root {
+  --main-font: "Poppins", sans-serif;
+  --fw-700: 700;
+  --fw-600: 600;
+  --fw-500: 500;
+  --fw-400: 400;
+  --fs-36: 36px;
+  --fs-24: 24px;
+  --fs-20: 20px;
+  --fs-18: 18px;
+  --fs-16: 16px;
+  --fs-14: 14px;
+  --fs-12: 12px;
+}
+.fw-p700-36 {
+  font-family: var(--main-font);
+  font-weight: var(--fw-700);
+  font-size: var(--fs-36);
+}
+.fw-p700-24 {
+  font-family: var(--main-font);
+  font-weight: var(--fw-700);
+  font-size: var(--fs-24);
+}
+.fw-p700-20 {
+  font-family: var(--main-font);
+  font-weight: var(--fw-700);
+  font-size: var(--fs-20);
+}
+.fw-p600-16 {
+  font-family: var(--main-font);
+  font-weight: var(--fw-600);
+  font-size: var(--fs-16);
+}
+.fw-p600-12 {
+  font-family: var(--main-font);
+  font-weight: var(--fw-600);
+  font-size: var(--fs-12);
+}
+.fw-p500-16 {
+  font-family: var(--main-font);
+  font-weight: var(--fw-500);
+  font-size: var(--fs-16);
+}
+.fw-p400-18 {
+  font-family: var(--main-font);
+  font-weight: var(--fw-400);
+  font-size: var(--fs-18);
+}
+.fw-p400-16 {
+  font-family: var(--main-font);
+  font-weight: var(--fw-400);
+  font-size: var(--fs-16);
+}
+.fw-p400-14 {
+  font-family: var(--main-font);
+  font-weight: var(--fw-400);
+  font-size: var(--fs-14);
+}
+.navbar {
+  -webkit-box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.logo-icon {
+  background: -o-linear-gradient(315deg, #ff5b00, #ff4a20);
+  background: linear-gradient(135deg, #ff5b00, #ff4a20);
+  width: 48px;
+  height: 48px;
+}
+.profile-container {
+  width: 40px;
+  height: 40px;
+}
+.profile-container:hover {
+  cursor: pointer;
+}
+.icons .icon1,
+.icons .icon2,
+.icons .icon3 {
+  -webkit-transition: all 0.3s;
+  -o-transition: all 0.3s;
+  transition: all 0.3s;
+}
+.icons .icon1:hover,
+.icons .icon2:hover,
+.icons .icon3:hover {
+  cursor: pointer;
+  color: #f54a00 !important;
+}
+.profile-image {
+  border: 2px solid #ffb86a;
+}
+@media (max-width: 991px) {
+  .navbar-toggler {
+    border: none !important;
+    -webkit-box-shadow: none !important;
+    box-shadow: none !important;
+  }
+  .navbar-toggler i {
+    -webkit-transition: all 0.3s;
+    -o-transition: all 0.3s;
+    transition: all 0.3s;
+  }
+  .navbar-toggler:hover i {
+    color: #f54a00 !important;
+  }
+  .mobile-link {
+    -webkit-transition: all 0.3s;
+    -o-transition: all 0.3s;
+    transition: all 0.3s;
+  }
+  .mobile-link:hover {
+    color: #f54a00 !important;
+  }
+}
+.recipe {
+  background-color: #fff8ec;
+  padding: 32px 0 48px 0;
+}
+.recipe-card {
+  overflow: hidden;
+}
+.floating-time-bar {
+  -webkit-transform: translate(6%, -16%);
+  -ms-transform: translate(6%, -16%);
+  transform: translate(6%, -16%);
+  width: 90%;
+  bottom: 0;
+  left: 0;
+}
+.orange-icon {
+  color: #ff8c00;
+}
+.red-icon {
+  color: #e62e2e;
+}
+.blue-icon {
+  color: #3498db;
+}
+.recipe-icon {
+  width: 50px;
+  height: 50px;
+  background-color: #ffedd4;
+  color: #f54a00;
+  -webkit-transition: all 0.3s;
+  -o-transition: all 0.3s;
+  transition: all 0.3s;
+}
+.recipe-icon:hover {
+  cursor: pointer;
+  background-color: #ffd7a8;
+}
+.recipe-tabs .nav-link:hover {
+  color: #d9531e !important;
+  border-bottom-color: transparent !important;
+}
+.recipe-tabs .nav-link.active {
+  color: #ff5722 !important;
+  border-bottom: 2px solid #ff5722 !important;
+}
+.try-button {
+  background: -o-linear-gradient(315deg, #ff5b00, #ff4a20);
+  background: linear-gradient(135deg, #ff5b00, #ff4a20);
+  border: transparent;
+  -webkit-transition: all 0.3s;
+  -o-transition: all 0.3s;
+  transition: all 0.3s;
+}
+.try-button:hover {
+  cursor: pointer;
+  background: -o-linear-gradient(315deg, #ec1f00, #ec1f00);
+  background: linear-gradient(135deg, #ec1f00, #ec1f00);
+  -webkit-transform: scale(105%);
+  -ms-transform: scale(105%);
+  transform: scale(105%);
+}
+.ingredients-container {
+  background-color: #fffaec;
+  border-radius: 15px;
+  padding: 20px 10px 20px 20px;
+  height: 380px;
+  overflow-y: auto;
+  -webkit-box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+.step-badge {
+  background-color: #ff6900;
+  width: 25px;
+  height: 25px;
+}
+.ingredients-container::-webkit-scrollbar {
+  width: 6px;
+}
+.ingredients-container::-webkit-scrollbar-track {
+  background: #ffebe0;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+.ingredients-container::-webkit-scrollbar-thumb {
+  background-color: #ffccbc;
+  border-radius: 10px;
+}
+.ingredients-container::-webkit-scrollbar-thumb:hover {
+  background-color: #b46653;
+}
+.instructions-container {
+  border-radius: 15px;
+  padding: 20px 10px 20px 20px;
+  height: 380px;
+  overflow-y: auto;
+}
+.step-box {
+  background-color: #ff6900;
+  width: 45px;
+  height: 45px;
+}
+.instructions-container::-webkit-scrollbar {
+  width: 6px;
+}
+.instructions-container::-webkit-scrollbar-track {
+  background: #ffebe0;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+.instructions-container::-webkit-scrollbar-thumb {
+  background-color: #ffccbc;
+  border-radius: 10px;
+}
+.instructions-container::-webkit-scrollbar-thumb:hover {
+  background-color: #b46653;
+}
+.nutrition-container {
+  border-radius: 15px;
+  height: 380px;
+  overflow-y: auto;
+}
+.nutrition-container::-webkit-scrollbar {
+  width: 6px;
+}
+.nutrition-container::-webkit-scrollbar-track {
+  background: #ffebe0;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+.nutrition-container::-webkit-scrollbar-thumb {
+  background-color: #ffccbc;
+  border-radius: 10px;
+}
+.nutrition-container::-webkit-scrollbar-thumb:hover {
+  background-color: #b46653;
+}
+.nutrition-container .calories {
+  background-color: #f9fafb;
+  width: 49%;
+}
+.nutrition-container .calories .step-icon1 {
+  background-color: #ffedd4;
+  color: #f54a00;
+  width: 40px;
+  height: 40px;
+}
+.nutrition-container .protein {
+  background-color: #f9fafb;
+  width: 49%;
+}
+.nutrition-container .protein .step-icon2 {
+  background-color: #dbeafe;
+  color: #155dfc;
+  width: 40px;
+  height: 40px;
+}
+.nutrition-container .carbohydrates {
+  background-color: #f9fafb;
+  width: 49%;
+}
+.nutrition-container .carbohydrates .step-icon3 {
+  background-color: #fef9c2;
+  color: #d08700;
+  width: 40px;
+  height: 40px;
+}
+.nutrition-container .fat {
+  background-color: #f9fafb;
+  width: 49%;
+}
+.nutrition-container .fat .step-icon4 {
+  background-color: #ffe2e2;
+  color: #e7000b;
+  width: 40px;
+  height: 40px;
+}
+.nutrition-container .fiber {
+  background-color: #f9fafb;
+  width: 49%;
+}
+.nutrition-container .fiber .step-icon5 {
+  background-color: #dbfce7;
+  color: #00a63e;
+  width: 40px;
+  height: 40px;
+}
+.nutrition-container .sodium {
+  background-color: #f9fafb;
+  width: 49%;
+}
+.nutrition-container .sodium .step-icon6 {
+  background-color: #fce7f3;
+  color: #e60076;
+  width: 40px;
+  height: 40px;
+}
+.Chef-container {
+  height: 380px;
+  overflow-y: auto;
+}
+.Chef-container::-webkit-scrollbar {
+  width: 6px;
+}
+.Chef-container::-webkit-scrollbar-track {
+  background: #ffebe0;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+.Chef-container::-webkit-scrollbar-thumb {
+  background-color: #ffccbc;
+  border-radius: 10px;
+}
+.Chef-container::-webkit-scrollbar-thumb:hover {
+  background-color: #b46653;
+}
+.Chef-container .text {
+  background-color: #fffbeb;
+  border-left: 6px solid #ffb900;
+}
+.Chef-container .text .check {
+  color: #e17100;
+}
+.Chef-container .text p {
+  -webkit-transform: translateY(10%);
+  -ms-transform: translateY(10%);
+  transform: translateY(10%);
+}
+@media (max-width: 991px) {
+  .reverse-flex {
+    -webkit-box-orient: vertical !important;
+    -webkit-box-direction: normal !important;
+    -ms-flex-direction: column !important;
+    flex-direction: column !important;
+    gap: 8px;
+  }
+  .reverse-flex .calories,
+  .reverse-flex .protein,
+  .reverse-flex .carbohydrates,
+  .reverse-flex .fat,
+  .reverse-flex .fiber,
+  .reverse-flex .sodium {
+    width: 100% !important;
+  }
+  .nav-item button {
+    font-weight: var(--fw-400) !important;
+    font-size: var(--fs-12) !important;
+  }
+  .recipe-tabs {
+    -ms-flex-wrap: nowrap !important;
+    flex-wrap: nowrap !important;
+    white-space: nowrap;
+  }
+}
